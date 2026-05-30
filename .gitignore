@@ -1,0 +1,10 @@
+build/
+cmake-build-*/
+*.cppdb
+*.exe
+*.obj
+*.o
+*.ilk
+*.pdb
+.vs/
+.vscode/
